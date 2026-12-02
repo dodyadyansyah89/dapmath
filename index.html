@@ -207,6 +207,11 @@
   #pelatihan .lock-msg{display:none;text-align:center;border:1.5px dashed var(--teal);border-radius:16px;padding:28px 20px}
   #pelatihan.locked .lock-msg{display:block}
   #pelatihan .lock-msg p{margin:0 0 14px}
+  /* Halaman Cek Nilai */
+  .nilai-box{max-width:640px;margin:10px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:32px 28px;text-align:center}
+  .nilai-box p{margin:0 0 20px;font-size:17px}
+  .nilai-box .btn-primary{background:var(--teal);color:#fff;margin-bottom:20px}
+  .nilai-box .nilai-help{margin:0;font-size:14px;color:var(--ink-soft)}
 </style>
 </head>
 <body>
@@ -220,6 +225,7 @@
       <a href="#pelatihan">Pelatihan</a>
       <a href="#tentang">Tentang Saya</a>
       <a href="#kontak">Kontak</a>
+      <a href="#cek-nilai">Cek Nilai</a>
     </div>
   </div>
 </nav>
@@ -598,6 +604,20 @@
   </div>
 </section>
 
+<!-- ================= 7. CEK NILAI ================= -->
+<section id="cek-nilai">
+  <div class="wrap">
+    <span class="eyebrow reveal">Nilai &amp; Raport</span>
+    <h2 class="sec-title reveal">Cek Nilai Siswa</h2>
+    <p class="sec-sub reveal">Portal nilai Matematika untuk siswa SMP Negeri 171 Jakarta — lihat nilai tugas, ulangan harian, dan raportmu.</p>
+    <div class="nilai-box reveal">
+      <p>Untuk masuk, gunakan <b>NIS masing-masing</b> sebagai <b>username dan password</b>.</p>
+      <a class="btn btn-primary" href="https://script.google.com/macros/s/AKfycbw-biv99pvPSaFlaA1YoSNhhCYTv9eW0t7RaoBSjlAZYj0efKEgPFj9namsAAii2z2saQ/exec" target="_blank" rel="noopener">Buka Portal Cek Nilai →</a>
+      <p class="nilai-help">NIS tidak bisa dipakai untuk masuk? Tanyakan ke wali kelasmu.</p>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="foot-brand">Dap<span class="math">Math</span></div>
@@ -706,7 +726,7 @@
   }
 
   /* Navigasi halaman satu-per-satu: hanya satu seksi tampil, skrol hanya di dalam #pages */
-  var PAGE_IDS = ["beranda","aplikasi","galeri","pelatihan","tentang","kontak"];
+  var PAGE_IDS = ["beranda","aplikasi","galeri","pelatihan","tentang","kontak","cek-nilai"];
   var pagesEl = document.getElementById("pages");
   var pageSections = {};
   PAGE_IDS.forEach(function(id){ pageSections[id] = document.getElementById(id); });
